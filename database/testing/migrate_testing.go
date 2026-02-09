@@ -6,7 +6,7 @@ package testing
 import (
 	"testing"
 
-	migrate "github.com/maozi01/eco-migrate"
+	migrate "github.com/vigor-drive/eco-migrate"
 )
 
 // TestMigrate runs integration-tests between the Migrate layer and database implementations.
@@ -15,7 +15,7 @@ func TestMigrate(t *testing.T, m *migrate.Migrate) {
 	TestMigrateDrop(t, m)
 }
 
-// Regression test for preventing a regression for #164 https://github.com/maozi01/eco-migratell/173
+// Regression test for preventing a regression for #164 https://github.com/vigor-drive/eco-migratell/173
 // Similar to TestDrop(), but tests the dropping mechanism through the Migrate logic instead, to check for
 // double-locking during the Drop logic.
 func TestMigrateDrop(t *testing.T, m *migrate.Migrate) {

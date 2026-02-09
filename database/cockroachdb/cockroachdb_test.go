@@ -11,14 +11,14 @@ import (
 	"testing"
 
 	"github.com/dhui/dktest"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/dktesting"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/dktesting"
 
 	_ "github.com/lib/pq"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
 
-	_ "github.com/maozi01/eco-migrate/source/file"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 const defaultPort = 26257

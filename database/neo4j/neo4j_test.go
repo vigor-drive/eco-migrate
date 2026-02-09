@@ -10,10 +10,10 @@ import (
 	"github.com/dhui/dktest"
 	"github.com/neo4j/neo4j-go-driver/neo4j"
 
-	migrate "github.com/maozi01/eco-migrate"
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	"github.com/maozi01/eco-migrate/dktesting"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	migrate "github.com/vigor-drive/eco-migrate"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	"github.com/vigor-drive/eco-migrate/dktesting"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 var (

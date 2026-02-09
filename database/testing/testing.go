@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/maozi01/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/database"
 )
 
 // Test runs tests against database implementations.

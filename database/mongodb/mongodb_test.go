@@ -14,15 +14,15 @@ import (
 	"time"
 
 	"github.com/dhui/dktest"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/dktesting"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/dktesting"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
 
-	_ "github.com/maozi01/eco-migrate/source/file"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 var (

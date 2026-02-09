@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	dStub "github.com/maozi01/eco-migrate/database/stub"
-	"github.com/maozi01/eco-migrate/source"
-	sStub "github.com/maozi01/eco-migrate/source/stub"
+	dStub "github.com/vigor-drive/eco-migrate/database/stub"
+	"github.com/vigor-drive/eco-migrate/source"
+	sStub "github.com/vigor-drive/eco-migrate/source/stub"
 )
 
 // sourceStubMigrations hold the following migrations:
@@ -116,7 +116,7 @@ func ExampleNewWithDatabaseInstance() {
 
 	// Create driver instance from db.
 	// Check each driver if it supports the WithInstance function.
-	// `import "github.com/maozi01/eco-migrate/database/postgres"`
+	// `import "github.com/vigor-drive/eco-migrate/database/postgres"`
 	instance, err := dStub.WithInstance(db, &dStub.Config{})
 	if err != nil {
 		log.Fatal(err)
@@ -166,7 +166,7 @@ func ExampleNewWithSourceInstance() {
 
 	// Create driver instance from DummyInstance di.
 	// Check each driver if it support the WithInstance function.
-	// `import "github.com/maozi01/eco-migrate/source/stub"`
+	// `import "github.com/vigor-drive/eco-migrate/source/stub"`
 	instance, err := sStub.WithInstance(di, &sStub.Config{})
 	if err != nil {
 		log.Fatal(err)

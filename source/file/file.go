@@ -5,8 +5,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/maozi01/eco-migrate/source"
-	"github.com/maozi01/eco-migrate/source/iofs"
+	"github.com/vigor-drive/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source/iofs"
 )
 
 func init() {

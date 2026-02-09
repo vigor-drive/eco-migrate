@@ -1,4 +1,4 @@
-module github.com/maozi01/eco-migrate
+module github.com/vigor-drive/eco-migrate
 
 go 1.24.0
 
@@ -17,7 +17,7 @@ require (
 	github.com/jackc/pgerrcode v0.0.0-20250907135507-afb5586c32a6
 	github.com/jackc/pgx/v4 v4.18.3
 	github.com/jackc/pgx/v5 v5.8.0
-	github.com/ktrysmt/go-bitbucket v0.9.88
+	github.com/ktrysmt/go-bitbucket v0.9.89
 	github.com/lib/pq v1.11.1
 	github.com/markbates/pkger v0.17.1
 	github.com/mattn/go-sqlite3 v1.14.33
@@ -28,12 +28,12 @@ require (
 	github.com/nakagami/firebirdsql v0.9.15
 	github.com/neo4j/neo4j-go-driver v1.8.3
 	github.com/rqlite/gorqlite v0.0.0-20250609141355-ac86a4a1c9a8
-	github.com/snowflakedb/gosnowflake v1.18.1
+	github.com/snowflakedb/gosnowflake v1.19.0
 	github.com/stretchr/testify v1.11.1
-	go.mongodb.org/mongo-driver v1.17.8
-	golang.org/x/oauth2 v0.34.0
+	go.mongodb.org/mongo-driver v1.17.9
+	golang.org/x/oauth2 v0.35.0
 	golang.org/x/tools/godoc v0.1.0-deprecated
-	google.golang.org/api v0.264.0
+	google.golang.org/api v0.265.0
 	modernc.org/ql v1.4.31
 	modernc.org/sqlite v1.44.3
 )
@@ -188,7 +188,7 @@ require (
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
 	google.golang.org/genproto v0.0.0-20251202230838-ff82c1b0f217 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20251202230838-ff82c1b0f217 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260122232226-8e98ce8d340d // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260128011058-8636f8732409 // indirect
 	google.golang.org/grpc v1.78.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect

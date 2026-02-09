@@ -3,5 +3,5 @@
 package cli
 
 import (
-	_ "github.com/maozi01/eco-migrate/source/github"
+	_ "github.com/vigor-drive/eco-migrate/source/github"
 )

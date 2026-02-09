@@ -10,7 +10,7 @@ import (
 	"path"
 	"strconv"
 
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 type driver struct {

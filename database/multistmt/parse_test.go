@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/maozi01/eco-migrate/database/multistmt"
+	"github.com/vigor-drive/eco-migrate/database/multistmt"
 )
 
 const maxMigrationSize = 1024

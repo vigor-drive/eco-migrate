@@ -18,10 +18,10 @@ import (
 	"testing"
 
 	"github.com/dhui/dktest"
-	migrate "github.com/maozi01/eco-migrate"
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	"github.com/maozi01/eco-migrate/dktesting"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	migrate "github.com/vigor-drive/eco-migrate"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	"github.com/vigor-drive/eco-migrate/dktesting"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 
 	"github.com/go-sql-driver/mysql"
 	"github.com/stretchr/testify/assert"

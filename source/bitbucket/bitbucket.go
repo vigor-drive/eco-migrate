@@ -10,7 +10,7 @@ import (
 	"strings"
 
 	"github.com/ktrysmt/go-bitbucket"
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 func init() {

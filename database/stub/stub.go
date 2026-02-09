@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"sync/atomic"
 
-	"github.com/maozi01/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/database"
 )
 
 func init() {

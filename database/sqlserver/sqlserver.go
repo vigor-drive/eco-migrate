@@ -12,8 +12,8 @@ import (
 	"sync/atomic"
 
 	"github.com/Azure/go-autorest/autorest/adal"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
 	mssql "github.com/microsoft/go-mssqldb" // mssql support
 )
 
@@ -278,7 +278,7 @@ func (ss *SQLServer) SetVersion(version int, dirty bool) error {
 
 	// Also re-write the schema version for nil dirty versions to prevent
 	// empty schema version for failed down migration on the first migration
-	// See: https://github.com/maozi01/eco-migratesues/330
+	// See: https://github.com/vigor-drive/eco-migratesues/330
 	if version >= 0 || (version == database.NilVersion && dirty) {
 		var dirtyBit int
 		if dirty {

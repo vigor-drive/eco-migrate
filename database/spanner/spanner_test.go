@@ -5,10 +5,10 @@ import (
 	"os"
 	"testing"
 
-	migrate "github.com/maozi01/eco-migrate"
+	migrate "github.com/vigor-drive/eco-migrate"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 
 	"cloud.google.com/go/spanner/spannertest"
 	"github.com/stretchr/testify/assert"

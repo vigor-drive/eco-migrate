@@ -1,3 +1,3 @@
 # iofs
 
-https://pkg.go.dev/github.com/maozi01/eco-migrate/source/iofs
+https://pkg.go.dev/github.com/vigor-drive/eco-migrate/source/iofs

@@ -16,12 +16,12 @@ import (
 	"testing"
 
 	"github.com/dhui/dktest"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
-	"github.com/maozi01/eco-migrate/dktesting"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/dktesting"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 const (

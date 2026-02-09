@@ -29,9 +29,9 @@ import (
     "database/sql"
 
     _ "github.com/go-sql-driver/mysql"
-    "github.com/maozi01/eco-migrate"
-    "github.com/maozi01/eco-migrate/database/mysql"
-    _ "github.com/maozi01/eco-migrate/source/file"
+    "github.com/vigor-drive/eco-migrate"
+    "github.com/vigor-drive/eco-migrate/database/mysql"
+    _ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 func main() {

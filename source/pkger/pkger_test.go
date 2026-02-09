@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/gobuffalo/here"
-	st "github.com/maozi01/eco-migrate/source/testing"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 	"github.com/markbates/pkger"
 	"github.com/markbates/pkger/pkging"
 	"github.com/markbates/pkger/pkging/mem"

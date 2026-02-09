@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/maozi01/eco-migrate/source"
-	"github.com/maozi01/eco-migrate/source/httpfs"
-	st "github.com/maozi01/eco-migrate/source/testing"
+	"github.com/vigor-drive/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source/httpfs"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 )
 
 type driver struct{ httpfs.PartialDriver }

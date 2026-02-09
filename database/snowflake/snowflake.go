@@ -12,7 +12,7 @@ import (
 	"sync/atomic"
 
 	"github.com/lib/pq"
-	"github.com/maozi01/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/database"
 	sf "github.com/snowflakedb/gosnowflake"
 )
 
@@ -255,7 +255,7 @@ func (p *Snowflake) SetVersion(version int, dirty bool) error {
 
 	// Also re-write the schema version for nil dirty versions to prevent
 	// empty schema version for failed down migration on the first migration
-	// See: https://github.com/maozi01/eco-migratesues/330
+	// See: https://github.com/vigor-drive/eco-migratesues/330
 	if version >= 0 || (version == database.NilVersion && dirty) {
 		query = `INSERT INTO "` + p.config.MigrationsTable + `" (version,
 				dirty) VALUES (` + strconv.FormatInt(int64(version), 10) + `,

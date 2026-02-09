@@ -3,8 +3,8 @@ package stub
 import (
 	"testing"
 
-	"github.com/maozi01/eco-migrate/source"
-	st "github.com/maozi01/eco-migrate/source/testing"
+	"github.com/vigor-drive/eco-migrate/source"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 )
 
 func Test(t *testing.T) {

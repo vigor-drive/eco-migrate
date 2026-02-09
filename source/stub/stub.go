@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 func init() {
