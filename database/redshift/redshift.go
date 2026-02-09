@@ -14,8 +14,8 @@ import (
 	"sync/atomic"
 
 	"github.com/lib/pq"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
 )
 
 func init() {
@@ -223,7 +223,7 @@ func (p *Redshift) SetVersion(version int, dirty bool) error {
 
 	// Also re-write the schema version for nil dirty versions to prevent
 	// empty schema version for failed down migration on the first migration
-	// See: https://github.com/maozi01/eco-migratesues/330
+	// See: https://github.com/vigor-drive/eco-migratesues/330
 	if version >= 0 || (version == database.NilVersion && dirty) {
 		query = `INSERT INTO "` + p.config.MigrationsTable + `" (version, dirty) VALUES ($1, $2)`
 		if _, err := tx.Exec(query, version, dirty); err != nil {

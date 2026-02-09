@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync/atomic"
 
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
 	_ "github.com/mattn/go-sqlite3"
 )
 
@@ -236,7 +236,7 @@ func (m *Sqlite) SetVersion(version int, dirty bool) error {
 
 	// Also re-write the schema version for nil dirty versions to prevent
 	// empty schema version for failed down migration on the first migration
-	// See: https://github.com/maozi01/eco-migratesues/330
+	// See: https://github.com/vigor-drive/eco-migratesues/330
 	if version >= 0 || (version == database.NilVersion && dirty) {
 		query := fmt.Sprintf(`INSERT INTO %s (version, dirty) VALUES (?, ?)`, m.config.MigrationsTable)
 		if _, err := tx.Exec(query, version, dirty); err != nil {

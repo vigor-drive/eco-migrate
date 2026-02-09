@@ -8,11 +8,11 @@ import (
 
 	"github.com/dhui/dktest"
 	"github.com/gocql/gocql"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/dktesting"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/dktesting"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 var (

@@ -3,7 +3,7 @@ FROM $DOCKER_IMAGE
 
 RUN apk add --no-cache git gcc musl-dev make
 
-WORKDIR /go/src/github.com/maozi01/eco-migrate
+WORKDIR /go/src/github.com/vigor-drive/eco-migrate
 
 ENV GO111MODULE=on
 ENV COVERAGE_DIR=/tmp/coverage

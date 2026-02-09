@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 // Test runs tests against source implementations.

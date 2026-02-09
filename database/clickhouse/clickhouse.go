@@ -11,9 +11,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
-	"github.com/maozi01/eco-migrate/database/multistmt"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/database/multistmt"
 )
 
 var (

@@ -8,7 +8,7 @@ import (
 	"path"
 	"strconv"
 
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 // PartialDriver is a helper service for creating new source drivers working with

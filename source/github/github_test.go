@@ -6,7 +6,7 @@ import (
 	"os"
 	"testing"
 
-	st "github.com/maozi01/eco-migrate/source/testing"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 	"github.com/stretchr/testify/assert"
 )
 

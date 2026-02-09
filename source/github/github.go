@@ -13,7 +13,7 @@ import (
 	"golang.org/x/oauth2"
 
 	"github.com/google/go-github/v39/github"
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 func init() {

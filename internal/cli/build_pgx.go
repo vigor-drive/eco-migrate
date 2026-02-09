@@ -3,5 +3,5 @@
 package cli
 
 import (
-	_ "github.com/maozi01/eco-migrate/database/pgx"
+	_ "github.com/vigor-drive/eco-migrate/database/pgx"
 )

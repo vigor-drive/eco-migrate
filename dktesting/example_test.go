@@ -10,7 +10,7 @@ import (
 )
 
 import (
-	"github.com/maozi01/eco-migrate/dktesting"
+	"github.com/vigor-drive/eco-migrate/dktesting"
 )
 
 func ExampleParallelTest() {

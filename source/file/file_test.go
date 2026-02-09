@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	st "github.com/maozi01/eco-migrate/source/testing"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 )
 
 const scheme = "file://"

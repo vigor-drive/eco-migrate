@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	migrate "github.com/maozi01/eco-migrate"
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	migrate "github.com/vigor-drive/eco-migrate"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 	_ "modernc.org/ql/driver"
 )
 

@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/maozi01/eco-migrate/database"
-	iurl "github.com/maozi01/eco-migrate/internal/url"
-	"github.com/maozi01/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/database"
+	iurl "github.com/vigor-drive/eco-migrate/internal/url"
+	"github.com/vigor-drive/eco-migrate/source"
 )
 
 // DefaultPrefetchMigrations sets the number of migrations to pre-read

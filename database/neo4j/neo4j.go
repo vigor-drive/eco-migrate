@@ -9,8 +9,8 @@ import (
 	"strconv"
 	"sync/atomic"
 
-	"github.com/maozi01/eco-migrate/database"
-	"github.com/maozi01/eco-migrate/database/multistmt"
+	"github.com/vigor-drive/eco-migrate/database"
+	"github.com/vigor-drive/eco-migrate/database/multistmt"
 	"github.com/neo4j/neo4j-go-driver/neo4j"
 )
 

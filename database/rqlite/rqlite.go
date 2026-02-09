@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync/atomic"
 
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database"
 	"github.com/rqlite/gorqlite"
 )
 
@@ -181,7 +181,7 @@ func (r *Rqlite) SetVersion(version int, dirty bool) error {
 
 	// Also re-write the schema version for nil dirty versions to prevent
 	// empty schema version for failed down migration on the first migration
-	// See: https://github.com/maozi01/eco-migratesues/330
+	// See: https://github.com/vigor-drive/eco-migratesues/330
 	insertQuery := fmt.Sprintf(`INSERT INTO %s (version, dirty) VALUES (?, ?)`, r.config.MigrationsTable)
 	if version >= 0 || (version == database.NilVersion && dirty) {
 		statements = append(statements, gorqlite.ParameterizedStatement{

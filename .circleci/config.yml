@@ -15,7 +15,7 @@ jobs:
 
     # Leave working directory unspecified and use defaults:
     # https://circleci.com/blog/go-v1.11-modules-and-circleci/
-    # working_directory: /go/src/github.com/maozi01/eco-migrate
+    # working_directory: /go/src/github.com/vigor-drive/eco-migrate
 
     environment:
       GO111MODULE: "on"

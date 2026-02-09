@@ -10,11 +10,11 @@ import (
 
 	_ "github.com/ClickHouse/clickhouse-go"
 	"github.com/dhui/dktest"
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/database/clickhouse"
-	dt "github.com/maozi01/eco-migrate/database/testing"
-	"github.com/maozi01/eco-migrate/dktesting"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/database/clickhouse"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
+	"github.com/vigor-drive/eco-migrate/dktesting"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 const defaultPort = 9000

@@ -6,11 +6,11 @@ import (
 	"errors"
 	"log"
 
-	"github.com/maozi01/eco-migrate"
+	"github.com/vigor-drive/eco-migrate"
 	"github.com/markbates/pkger"
 
-	_ "github.com/maozi01/eco-migrate/database/postgres"
-	_ "github.com/maozi01/eco-migrate/source/pkger"
+	_ "github.com/vigor-drive/eco-migrate/database/postgres"
+	_ "github.com/vigor-drive/eco-migrate/source/pkger"
 	_ "github.com/lib/pq"
 )
 

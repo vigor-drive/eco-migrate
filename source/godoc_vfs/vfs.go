@@ -7,8 +7,8 @@
 package godoc_vfs
 
 import (
-	"github.com/maozi01/eco-migrate/source"
-	"github.com/maozi01/eco-migrate/source/httpfs"
+	"github.com/vigor-drive/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source/httpfs"
 
 	"golang.org/x/tools/godoc/vfs"
 	vfs_httpfs "golang.org/x/tools/godoc/vfs/httpfs"

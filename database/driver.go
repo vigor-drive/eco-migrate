@@ -9,7 +9,7 @@ import (
 	"io"
 	"sync"
 
-	iurl "github.com/maozi01/eco-migrate/internal/url"
+	iurl "github.com/vigor-drive/eco-migrate/internal/url"
 )
 
 var (

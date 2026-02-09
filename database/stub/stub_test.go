@@ -3,11 +3,11 @@ package stub
 import (
 	"testing"
 
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/source"
-	"github.com/maozi01/eco-migrate/source/stub"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/source"
+	"github.com/vigor-drive/eco-migrate/source/stub"
 
-	dt "github.com/maozi01/eco-migrate/database/testing"
+	dt "github.com/vigor-drive/eco-migrate/database/testing"
 )
 
 func Test(t *testing.T) {

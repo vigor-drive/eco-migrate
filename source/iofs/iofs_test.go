@@ -5,8 +5,8 @@ package iofs_test
 import (
 	"testing"
 
-	"github.com/maozi01/eco-migrate/source/iofs"
-	st "github.com/maozi01/eco-migrate/source/testing"
+	"github.com/vigor-drive/eco-migrate/source/iofs"
+	st "github.com/vigor-drive/eco-migrate/source/testing"
 )
 
 func Test(t *testing.T) {

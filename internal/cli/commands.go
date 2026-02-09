@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	migrate "github.com/maozi01/eco-migrate"
-	_ "github.com/maozi01/eco-migrate/database/stub" // TODO remove again
-	_ "github.com/maozi01/eco-migrate/source/file"
+	migrate "github.com/vigor-drive/eco-migrate"
+	_ "github.com/vigor-drive/eco-migrate/database/stub" // TODO remove again
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 var (

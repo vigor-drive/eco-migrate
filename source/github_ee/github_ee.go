@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/maozi01/eco-migrate/source"
-	gh "github.com/maozi01/eco-migrate/source/github"
+	"github.com/vigor-drive/eco-migrate/source"
+	gh "github.com/vigor-drive/eco-migrate/source/github"
 
 	"github.com/google/go-github/v39/github"
 )

@@ -3,7 +3,7 @@ ARG VERSION
 
 RUN apk add --no-cache git gcc musl-dev make
 
-WORKDIR /go/src/github.com/maozi01/eco-migrate
+WORKDIR /go/src/github.com/vigor-drive/eco-migrate
 
 ENV GO111MODULE=on
 
@@ -19,7 +19,7 @@ FROM alpine:3.21
 
 RUN apk add --no-cache ca-certificates
 
-COPY --from=builder /go/src/github.com/maozi01/eco-migrate/build/migrate.linux-386 /usr/local/bin/migrate
+COPY --from=builder /go/src/github.com/vigor-drive/eco-migrate/build/migrate.linux-386 /usr/local/bin/migrate
 RUN ln -s /usr/local/bin/migrate /migrate
 
 ENTRYPOINT ["migrate"]

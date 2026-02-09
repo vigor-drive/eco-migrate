@@ -122,9 +122,9 @@ Here is a very simple app running migrations for the above configuration:
 import (
 	"log"
 
-	"github.com/maozi01/eco-migrate"
-	_ "github.com/maozi01/eco-migrate/database/cockroachdb"
-	_ "github.com/maozi01/eco-migrate/source/file"
+	"github.com/vigor-drive/eco-migrate"
+	_ "github.com/vigor-drive/eco-migrate/database/cockroachdb"
+	_ "github.com/vigor-drive/eco-migrate/source/file"
 )
 
 func main() {

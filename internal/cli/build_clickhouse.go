@@ -4,5 +4,5 @@ package cli
 
 import (
 	_ "github.com/ClickHouse/clickhouse-go"
-	_ "github.com/maozi01/eco-migrate/database/clickhouse"
+	_ "github.com/vigor-drive/eco-migrate/database/clickhouse"
 )

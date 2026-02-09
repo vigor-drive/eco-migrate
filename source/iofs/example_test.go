@@ -6,9 +6,9 @@ import (
 	"embed"
 	"log"
 
-	migrate "github.com/maozi01/eco-migrate"
-	_ "github.com/maozi01/eco-migrate/database/postgres"
-	"github.com/maozi01/eco-migrate/source/iofs"
+	migrate "github.com/vigor-drive/eco-migrate"
+	_ "github.com/vigor-drive/eco-migrate/database/postgres"
+	"github.com/vigor-drive/eco-migrate/source/iofs"
 )
 
 //go:embed testdata/migrations/*.sql

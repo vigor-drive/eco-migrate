@@ -1,8 +1,8 @@
 package godoc_vfs_test
 
 import (
-	migrate "github.com/maozi01/eco-migrate"
-	"github.com/maozi01/eco-migrate/source/godoc_vfs"
+	migrate "github.com/vigor-drive/eco-migrate"
+	"github.com/vigor-drive/eco-migrate/source/godoc_vfs"
 	"golang.org/x/tools/godoc/vfs/mapfs"
 )
 
